@@ -1,6 +1,6 @@
 # 🏠 imovelfilme
 
-[![Seu anúncio vira filme](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/)
+[![Seu anúncio vira filme](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -74,4 +74,4 @@ MIT. Fontes Sora e Inter: SIL OFL 1.1. Trilhas em `assets/trilhas/`: geradas loc
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-imovelfilme)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/index.html)
