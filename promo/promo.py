@@ -22,20 +22,20 @@ DEMO = RAIZ / "projetos" / "demo"
 XF = 0.5
 
 CSS_EXTRA = """
-.escuro{background:#0c0c10}
+.escuro{background:#0a0a14}
 .kick{font:700 calc(28*var(--u))/1 Inter,sans-serif;letter-spacing:.22em;color:#FACC15}
 .tit{font:800 calc(76*var(--u))/1.05 Sora,sans-serif;margin:calc(14*var(--u)) 0 0;max-width:20ch;text-wrap:balance}
 .topo{position:absolute;left:calc(96*var(--u));top:calc(70*var(--u))}
 .janela{position:absolute;left:calc(560*var(--u));right:calc(96*var(--u));top:calc(250*var(--u));bottom:0;border-radius:calc(16*var(--u)) calc(16*var(--u)) 0 0;overflow:hidden;background:#fff;border:1px solid #2a2a33}
 .barra-nav{height:calc(64*var(--u));background:#1d1d24;display:flex;align-items:center;gap:calc(12*var(--u));padding:0 calc(22*var(--u))}
 .ponto{width:calc(16*var(--u));height:calc(16*var(--u));border-radius:50%;background:#3a3a44}
-.url{flex:1;margin-left:calc(18*var(--u));height:calc(40*var(--u));border-radius:999px;background:#0c0c10;color:#e8e8ee;font:400 calc(24*var(--u))/calc(40*var(--u)) Inter,sans-serif;padding:0 calc(22*var(--u));white-space:nowrap;overflow:hidden}
+.url{flex:1;margin-left:calc(18*var(--u));height:calc(40*var(--u));border-radius:999px;background:#0a0a14;color:#e8e8ee;font:400 calc(24*var(--u))/calc(40*var(--u)) Inter,sans-serif;padding:0 calc(22*var(--u));white-space:nowrap;overflow:hidden}
 .pagina{position:absolute;left:0;right:0;top:calc(64*var(--u));width:100%}
 .lado{position:absolute;left:calc(96*var(--u));top:calc(330*var(--u));width:calc(400*var(--u))}
 .passo{font:400 calc(34*var(--u))/1.35 Inter,sans-serif;color:#d8d8e0}
 .dados{position:absolute;left:calc(96*var(--u));top:calc(260*var(--u));width:calc(760*var(--u))}
 .dado{display:flex;justify-content:space-between;gap:calc(40*var(--u));text-align:right;align-items:baseline;border-bottom:1px solid #2a2a33;padding:calc(18*var(--u)) 0;font:700 calc(38*var(--u))/1.2 Inter,sans-serif}
-.dado span{flex:none;text-align:left;font:400 calc(22*var(--u))/1 Inter,sans-serif;letter-spacing:.14em;color:#9a9aa6;text-transform:uppercase}
+.dado span{flex:none;text-align:left;font:400 calc(22*var(--u))/1 Inter,sans-serif;letter-spacing:.14em;color:#9a97a8;text-transform:uppercase}
 .grade-fotos{position:absolute;right:calc(96*var(--u));top:calc(260*var(--u));width:calc(840*var(--u));display:grid;grid-template-columns:repeat(3,1fr);gap:calc(12*var(--u))}
 .grade-fotos img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:calc(10*var(--u))}
 .nota{position:absolute;left:calc(96*var(--u));bottom:calc(60*var(--u));font:400 calc(26*var(--u))/1.3 Inter,sans-serif;color:#e8e8ee;background:rgba(8,8,12,.7);padding:calc(12*var(--u)) calc(20*var(--u));border-radius:calc(10*var(--u))}
@@ -99,7 +99,7 @@ def cenas(a: dict, b: dict) -> list[dict]:
             '<div class="fim2"><div class="marca">imovel<b>filme</b></div>'
             '<div class="sub">Do link do anúncio ao filme do imóvel</div>'
             '<div class="sub" style="font-size:calc(38*var(--u));color:#b4b4be">grátis · código aberto · roda com a sua assinatura</div>'
-            '<div class="repo">github.com/linnoff88-dev/imovelfilme</div><div class="pill">ARCKHÉ AI</div></div>',
+            '<div class="repo">github.com/linnoff88-dev/arckhe-imovelfilme</div><div class="pill">ARCKHÉ AI</div></div>',
          "js": "qa('.fim2 > *').forEach(function(el,k){tl.from(el,{opacity:0,y:24,duration:.55,ease:'power2.out'},.3+k*.25);});"},
     ]
 

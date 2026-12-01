@@ -167,10 +167,10 @@ CSS = """
 @font-face{font-family:'Sora';src:url(assets/fonts/Sora-800.woff2) format('woff2');font-weight:800}
 @font-face{font-family:'Inter';src:url(assets/fonts/Inter-400.woff2) format('woff2');font-weight:400}
 @font-face{font-family:'Inter';src:url(assets/fonts/Inter-700.woff2) format('woff2');font-weight:700}
-html,body{margin:0;width:100%;height:100%;background:#0c0c10}
-#root{position:relative;width:100%;height:100%;overflow:hidden;background:#0c0c10;color:#fff;font-family:Inter,sans-serif;
+html,body{margin:0;width:100%;height:100%;background:#0a0a14}
+#root{position:relative;width:100%;height:100%;overflow:hidden;background:#0a0a14;color:#fff;font-family:Inter,sans-serif;
   --u:calc(min(var(--W),var(--H))/1080)}
-.cena{position:absolute;inset:0;overflow:hidden;background:#0c0c10}
+.cena{position:absolute;inset:0;overflow:hidden;background:#0a0a14}
 .ph,.ph2{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
 .borrada{filter:blur(18px) brightness(.55);transform:scale(1.1)}
 .deco{position:absolute;inset:0;overflow:hidden}
