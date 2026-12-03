@@ -74,4 +74,4 @@ MIT. Sora and Inter fonts: SIL OFL 1.1. Tracks in `assets/trilhas/`: generated l
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
