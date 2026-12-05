@@ -1,6 +1,6 @@
 # 🏠 imovelfilme
 
-[![Tu anuncio se vuelve película](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/es/)
+[![Tu anuncio se vuelve película](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/)](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

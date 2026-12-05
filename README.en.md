@@ -1,6 +1,6 @@
 # 🏠 imovelfilme
 
-[![Your listing becomes a film](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/en/)
+[![Your listing becomes a film](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/)](https://linnoff88-dev.github.io/arckhe-imovelfilme/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
